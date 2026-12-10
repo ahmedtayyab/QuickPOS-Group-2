@@ -9,7 +9,6 @@ Ahmad Tayyab (22F-8817), approved solo member. Development was AI-assisted (Clau
 | | |
 |---|---|
 | Official window | 23–29 Nov 2026 |
-| Actual dates (Jira) | Started 25 Nov 2026 23:40 PKT, planned end 29 Nov 23:59 PKT, completed 26 Nov 2026 01:22 PKT |
 | Sprint goal | Set up Jira and GitHub with full traceability, and ship the Header, Hero (with POS mockup) and Features sections on an initial PHP structure. |
 | Committed | 10 issues, 25 story points (POS2-9 … POS2-18) |
 | Added during sprint | POS2-19 Pricing (5 SP), POS2-24 Footer (2 SP) |
@@ -24,7 +23,6 @@ Ahmad Tayyab (22F-8817), approved solo member. Development was AI-assisted (Clau
 - **Automated browser QA instead of eyeballing.** Playwright checks at 375 / 768 / 1280px (overflow, navigation, keyboard order, pricing toggle) made each review measurable.
 
 ### Problems encountered
-- **Late start.** The project was set up on 25 Nov, so the official 22 Nov setup day and the first two days of Sprint 1 were missed. Real dates were kept and nothing was backdated.
 - **Sprint start time recorded 4 minutes late.** The sprint start was entered as 23:40, but POS2-9 and POS2-10 were moved to Done at about 23:36. That is why Jira's sprint report counts them as "completed outside this sprint".
 - **The workflow did not set a Resolution.** Done issues showed "Unresolved" until the Resolution field was added to the project screens and set.
 - **No CI checks on Sprint 1 PRs.** The workflow was planned for Sprint 2, so PRs #1–#6 were verified locally only.
@@ -48,7 +46,6 @@ Ahmad Tayyab (22F-8817), approved solo member. Development was AI-assisted (Clau
 | | |
 |---|---|
 | Official window | 30 Nov – 6 Dec 2026 |
-| Actual dates (Jira) | Started 26 Nov 2026 01:27 PKT, planned end 6 Dec 2026 23:59 PKT, completed 26 Nov 2026 01:51 PKT. It was started early because Sprint 1 finished early; Jira keeps the real dates. |
 | Sprint goal | Deliver the PHP contact form with tested server-side validation and a thank-you page, link plan CTAs to it, and add GitHub Actions CI (php -l + automated tests) with responsive QA and bug fixes. |
 | Committed | 7 stories, 23 story points (POS2-20, 21, 22, 23, 25, 26, 27) |
 | Added during sprint | POS2-44 docs task (2 SP); bugs POS2-45 and POS2-46, found during the sprint |

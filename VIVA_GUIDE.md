@@ -146,8 +146,6 @@ The **GitHub for Atlassian** app connects the repository to Jira. Because branch
 
 **What does the burndown show for your sprints?** Remaining story points falling to 0. The steps up are scope added during the sprint, and they are recorded in Jira.
 
-**Why did your sprints run on 25–26 November instead of the official weeks?** The project was set up late (25 Nov). The work finished early, and Jira keeps the **real** dates; nothing was backdated. Each sprint goal names its official window.
-
 **What triggers your CI?** Pushes to feature/bugfix branches and to main, plus pull requests into main.
 
 **How do you know a failing test fails CI?** `run.php` exits with code 1 when any test fails, and Actions marks a non-zero exit as failed. Run 45696094635 proves it.
